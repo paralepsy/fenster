@@ -1,4 +1,4 @@
-*NOTE*: i stole this from (zserge)[https://github.com/zserge/fenster] since it seemed the project was dead.
+*NOTE*: i stole this from https://github.com/zserge/fenster since it seemed the project was dead.
 
 # Fenster
 
